@@ -641,6 +641,7 @@ section, .colophon { padding: clamp(3.5rem, 9vw, 7rem) var(--pad); }
 .log__item:first-child { border-top: 0; }
 .log__date { font-family: var(--mono); font-size: 0.8rem; color: var(--accent); font-weight: 500; letter-spacing: 0.01em; }
 .log__text { color: var(--brown-deep); }
+.log__more { max-width: var(--maxw); margin: clamp(1.4rem, 3vw, 2.2rem) auto 0; }
 
 /* ===================================================================
    COLOPHON (built with Claude Code)

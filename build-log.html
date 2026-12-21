@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Build log — Kris Kolos</title>
+  <meta name="description" content="Build log — a dated record of what Kris Kolos has been building, newest first." />
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Build log — Kris Kolos" />
+  <meta property="og:description" content="A dated record of what Kris Kolos has been building." />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,400..600&family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css?v=3" />
+</head>
+<body>
+
+  <!-- ============ STICKY NAV ============ -->
+  <header class="nav" id="top">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__brand" aria-label="Kris Kolos — home">
+        <svg class="nav__mark" viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="13" aria-hidden="true">
+          <line x1="48" y1="6" x2="48" y2="90" />
+          <line x1="14" y1="12" x2="82" y2="84" />
+          <line x1="82" y1="12" x2="14" y2="84" />
+        </svg>
+        <span class="nav__word">KRIS<span class="nav__sq"></span></span>
+      </a>
+      <button class="nav__toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav__links">
+        <a href="projects.html">Projects</a>
+        <a href="index.html#about">About</a>
+        <a href="build-log.html" class="active">Log</a>
+        <a href="#contact" class="nav__cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ PAGE HEADER ============ -->
+    <section class="pagehead">
+      <div class="pagehead__inner">
+        <h1 class="pagehead__title">Build log</h1>
+      </div>
+    </section>
+
+    <!-- ============ FULL BUILD LOG (newest first) ============ -->
+    <section class="now">
+      <ol class="log">
+        <li class="log__item">
+          <time class="log__date">Nov 2026</time>
+          <p class="log__text">Built the first offline version of my real estate platform, turning the new system design into working screens and flows that connect buyers and renters to realtors and properties.</p>
+        </li>
+        <li class="log__item">
+          <time class="log__date">Oct 2026</time>
+          <p class="log__text">Reset the real estate project back to the system design level and rebuilt the architecture from the ground up, applying what I learned in my System Design and IT Audit courses to get the foundation right before building more.</p>
+        </li>
+        <li class="log__item">
+          <time class="log__date">Aug 2026</time>
+          <p class="log__text">Started a real estate platform to host and connect buyers and renters with realtors and properties.</p>
+        </li>
+        <li class="log__item">
+          <time class="log__date">Jul 2026</time>
+          <p class="log__text">Finished the SOC alert-triage copilot and deployed this portfolio. Made the copilot repo public, embedded a live replay of its recorded investigations on the projects page, and put the whole site live on Vercel.</p>
+        </li>
+        <li class="log__item">
+          <time class="log__date">Jul 2026</time>
+          <p class="log__text">Grew the SOC alert-triage copilot from single-alert to full-queue mode: it now triages a whole batch of alerts in one run, each with its own evidence trail and verdict. Built a browser dashboard that replays the queue as a live "shift report," with an economics view and sorting, plus a cost analysis (about 4 cents per alert) and a written failure review of a case it first got wrong, then fixed.</p>
+        </li>
+        <li class="log__item">
+          <time class="log__date">Jul 2026</time>
+          <p class="log__text">Built v1 of my SOC alert-triage copilot: a Node.js CLI on the Anthropic API that runs an agentic loop with five investigation tools and triages synthetic SIEM alerts to a structured verdict. It becomes the featured project here once it ships.</p>
+        </li>
+        <li class="log__item">
+          <time class="log__date">Jul 2026</time>
+          <p class="log__text">Built and shipped v1 of this site with Claude Code. Plain HTML, CSS, and JavaScript, no framework. Custom monogram, warm cream and navy design system, terminal-style demo panel. Next: a hands-on security project for the featured slot.</p>
+        </li>
+      </ol>
+      <div class="log__more">
+        <a class="btn" href="index.html#now">← Back to home</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ CONTACT FOOTER ============ -->
+  <footer class="contact" id="contact">
+    <div class="contact__inner">
+      <p class="contact__kicker">Get in touch</p>
+      <h2 class="contact__headline">Let's talk.</h2>
+      <a class="contact__email" href="mailto:kmkolos04@gmail.com">kmkolos04@gmail.com</a>
+      <div class="contact__links">
+        <a href="https://www.linkedin.com/in/KKOLOS" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/KMKolos" target="_blank" rel="noopener">GitHub</a>
+        <a href="resume.pdf?v=5" target="_blank" rel="noopener">Resume</a>
+      </div>
+      <p class="contact__fine">© <span id="year"></span> Kristopher Kolos. Built with Claude Code.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
